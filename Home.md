@@ -11,10 +11,11 @@ This wiki is currently being built.
 1. Assets
 2. Data Feeds
 3. Calculations
-4. Trading
-5. Exchange
-6. Identity
-7. Meta
+4. Invest/redeem
+5. Trading
+6. Exchange
+7. Identity
+8. Meta
 
 ## Coding style
 
