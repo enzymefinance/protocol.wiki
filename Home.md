@@ -10,7 +10,7 @@ This wiki is currently being built.
 
 1. Assets
 
-Asset address as deployed to ropsten testnet
+Asset addresses as deployed to ropsten testnet
 
  - Ether Token: 0x632a40acd4975295495f45190e612ef15c84ae91
  - Bitcoin Token: 0xCb8d1b21f0CEB07959E47Eb8152F25332939c0dC
