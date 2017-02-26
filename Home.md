@@ -8,7 +8,7 @@ This wiki is currently being built.
 
 ## Module classes overview
 
-1. Assets addresses as deployed to ropsten testnet
+1. Asset addresses as deployed to ropsten testnet
  - Ether Token: 0x632a40acd4975295495f45190e612ef15c84ae91
  - Bitcoin Token: 0xCb8d1b21f0CEB07959E47Eb8152F25332939c0dC
  - Rep Token: 0x9265C634b43BaFc5305fed65c157eE1d7B6B8B50
