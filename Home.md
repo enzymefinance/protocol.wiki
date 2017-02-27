@@ -6,16 +6,23 @@ A blockchain protocol for digital asset management. It enables participants to s
 
 This wiki is currently being built.
 
-## Module classes overview
+## Core Overview
 
-1. Assets and Asset Wrappers
+1. Design overview
+2. Performance calculations
+3. Share Price calculations
+
+## Module Classes Overview
+
+1. Asset/Wrappers
 2. Data Feeds
-3. Calculations
-4. Invest/redeem
-5. Trading
-6. Exchange
-7. Identity
-8. Meta
+3. Exchanges
+4. Universe
+5. Management/Performance Fees
+6. Invest/Redeem
+7. Risk Management
+7. Compliance
+8. Governance
 
 ## Coding style
 
