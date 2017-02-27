@@ -1,3 +1,16 @@
+## Overview
+
+Assets and Asset Wrappers describes, how Assets should be built to be compliant with the Melon Protocol but also the Melon Portal (Interface).
+
+**Important** Assets and Asset Wrappers are not a module class, as in general they are not specifically developed for Melon. Even if there needs to be a wrapper built, it can be assumed that there is at least one group or party incentivised to do so. For example the asset Creator.
+
+## Technical Overview
+
+- `name`
+- `symbol`
+- `decimals`
+- all functions and fields from [ERC20 Token contract](https://github.com/ethereum/EIPs/issues/20) standard
+
 ## Assets Deployed on Ropsten
 - Ether Token: 0x632a40acd4975295495f45190e612ef15c84ae91
 - Bitcoin Token: 0xCb8d1b21f0CEB07959E47Eb8152F25332939c0dC
