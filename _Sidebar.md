@@ -6,12 +6,12 @@
 - [[Pricing of Module class rewards]]
 - [[Pricing of Melon trading fees]]
 
-## Assets
-- [[Asset/Wrappers]]
-
 ## Core
 - [[Performance calculations]]
 - [[Share Price calculations]]
+
+## Assets
+- [[Asset/Wrappers]]
 
 ## Modules Classes
 - [[Data Feeds]]
