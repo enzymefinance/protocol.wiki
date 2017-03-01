@@ -43,9 +43,9 @@ Disadvantages are
 
 ### Hybrid approach
 
-The Melonport solution for a data feed module is derived from the continous delivery approach.
+The Melonport solution for a data feed module is mostly derived from the continous delivery approach.
 
-By using a self imposed frequency _f_ for how often the data feed smart-contract should be updated with new data and by using a _expiration date_ for the validity of the data one can set a upper limit for how much data can be delayed within the continous calls.
+By using a self imposed frequency _f_ for how often the data feed smart-contract should be updated with new data and by using a _expiration time_ for the how long data is considered valid. One can set a upper limit for how long data can be delayed between the continous calls.
 
 Advantage of this approach are
 - No visibility of the data _request_ before the data has been delivered.
@@ -55,4 +55,23 @@ Advantage of this approach are
 
 ### Malicious or Inactive Data Feed
 
-Should a data feed smart-contract operator become malicious or inactive, i.e. deliver wrong data or stop delivering data at all to the data feed contract all investors of any given portfolio can still redeem the portion they own of all assets a protfolio holds _independently_ of an active data feed.
+Should a data feed smart-contract operator become malicious or inactive, i.e. deliver wrong or infrequent data or stop delivering data at all to the data feed contract all investors of any given portfolio can still redeem the portion they own of all assets a protfolio holds _independently_ of an active data feed.
+
+## Technical Overview
+
+### General Implemenations
+
+All data feed smart-contracts should have two fields called _frequency_ and _validity_.
+
+The corresponding function signatures in Solidity are
+
+- `function getFrequency() constant returns (uint) { return frequency; }`
+- `function getValidity() constant returns (uint) { return validity; }`
+
+### Price Feeds
+
+Price Feeds are a subset of Data Feeds.
+
+- Information
+  - `Price`
+  - `Timestamp`
