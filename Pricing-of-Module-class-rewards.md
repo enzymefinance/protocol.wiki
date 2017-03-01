@@ -36,9 +36,11 @@ The setting of the initial inflation amount is set by Melonport AG at a maximum 
 Module Class | Developement and Research costs | Maintenance, Hardware and Server costs
 --- | --- | ---
 Data Feeds | Low | High
-Data Feeds | Low | High
-Data Feeds | Low | High
-1 | 2 | 3
-
+Exchanges | High | Low
+Universe | Low | Low
+Universe | Low | Low
+Universe | Low | Low
+Universe | Low | Low
+Universe | Low | Low
 ### Decentralized Governance
 
