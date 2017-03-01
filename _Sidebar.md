@@ -11,8 +11,10 @@
 - [[Performance calculations]]
 - [[Share Price calculations]]
 
-## Modules
+## Assets
 - [[Asset/Wrappers]]
+
+## Modules Classes
 - [[Data Feeds]]
 - [[Exchanges]]
 - [[Universe]]
