@@ -2,9 +2,10 @@
 
 A blockchain protocol for digital asset management. It enables participants to set up, manage and invest in digital asset management strategies in a way that minimizes the requirements for trust.
 
-## Work in progress
+## **Draft Version**
+This document is a draft and is provided for information only. 
 
-This wiki is currently being built.
+**The information contained herein is subject to change.**
 
 ## Coding style
 
