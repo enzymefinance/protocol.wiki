@@ -2,6 +2,25 @@
 
 A blockchain protocol for digital asset management. It enables participants to set up, manage and invest in digital asset management strategies in a way that minimizes the requirements for trust.
 
+## Mission
+
+**DO's**
+- Minimizes the requirements for trust
+- Maximize transparency
+   - Accounting,
+   - Track-record
+- Minimize costs
+   - Setup costs
+   - Running costs
+- Prevent/limit front running
+   - See [[Exchange]]
+- Prevent/limit insider trading
+   - See [[Risk Management]]
+- Prevent/limit market manipulation
+   - See [[Risk Management]]
+- Prevent/limit unequal treatment of portfolio clients
+- Prevent/limit embezzlement of funds
+
 ## **Draft Version**
 This document is a draft and is provided for information only. 
 
