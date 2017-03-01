@@ -38,9 +38,13 @@ Module Class | Developement and Research costs | Maintenance, Hardware and Serve
 Data Feeds | Low | High
 Exchanges | High | Low
 Universe | Low | Low
-Universe | Low | Low
-Universe | Low | Low
-Universe | Low | Low
-Universe | Low | Low
+Management Fee | Low | Low
+Performance Fee | Low | Low
+Invest | Low | Low
+Redeem | Low | Low
+Redeem | Low | Low
+Redeem | Low | Low
+
+
 ### Decentralized Governance
 
