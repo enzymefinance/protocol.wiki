@@ -2,8 +2,11 @@
 - [Installation](https://github.com/melonproject/protocol#installation)
 - [Testing](https://github.com/melonproject/protocol#testing)
 
+## Economics
+- [[Pricing of Module class rewards]]
+- [[Pricing of Melon trading fees]]
+
 ## Core
-- [[Design overview]]
 - [[Performance calculations]]
 - [[Share Price calculations]]
 
