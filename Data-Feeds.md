@@ -75,3 +75,8 @@ Price Feeds are a subset of Data Feeds.
 - Information
   - `Price`
   - `Timestamp`
+
+The corresponding function signatures in Solidity are
+
+- `function getPrice(address ofAsset) constant returns (uint) { return informations[ofAsset].price; }`
+- `function getTimestamp(address ofAsset) constant returns (uint) { return informations[ofAsset].timestamp; }`
