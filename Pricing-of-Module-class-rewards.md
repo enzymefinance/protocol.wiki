@@ -49,3 +49,5 @@ Governance | High | High
 The setting of the percentage amount will eventually be set by the Melon token Holders via decentralized governance.
 The setting of the initial inflation amount will eventually be set by the Melon token Holders via decentralized governance.
 
+How to maximize voter participation and how to organize voting in an orderly fashion is subject to further resarch.
+
