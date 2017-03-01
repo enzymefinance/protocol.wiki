@@ -3,7 +3,6 @@
 - [Testing](https://github.com/melonproject/protocol#testing)
 
 ## Economics
-- [[Setting of Inflation amount]]
 - [[Pricing of Module class rewards]]
 - [[Pricing of Melon trading fees]]
 
