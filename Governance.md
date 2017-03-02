@@ -4,7 +4,7 @@ Decentralised governance is a key part of the Melon protocol. Especially importa
 
 - Melon protocol upgrades
 - Melon trading fees, Melon inflation amount and Melon module class distributions
-- Allocation of `Maintenance & Multichain` funds
+- Allocation of _Maintenance & Multichain_ funds
 
 Looking at the above decision making points we can categorize them into three `meta` topics or three different kinds of Governance
 
@@ -27,4 +27,4 @@ For the economic governance it is likely that it will be a system of _continuous
 
 The political governance aspect will likely be the only kind of governance that requires active participation of the Melon token holders. 
 
-It's likely that votes of this kind of governance would be held once or twice a year in an _annual or semi-annual general meeting_ of Melon token holders to discuss how `Maintenance & Multichain` funds should be allocated. Platforms like [Boardroom](http://boardroom.to/) could help facilitate this meeting in a decentralized way.
+It's likely that votes of this kind of governance would be held once or twice a year in an _annual or semi-annual general meeting_ of Melon token holders to discuss how _Maintenance & Multichain_ funds should be allocated. Platforms like [Boardroom](http://boardroom.to/) could help facilitate this meeting in a decentralized way.
