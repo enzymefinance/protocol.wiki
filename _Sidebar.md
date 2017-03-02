@@ -4,7 +4,7 @@
 
 ## Economics
 - [[Melon reward distribution]]
-- [[Melon trading fees]]
+- [[Melon usage fees]]
 
 
 ## Core
