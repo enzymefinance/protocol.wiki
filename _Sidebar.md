@@ -3,8 +3,10 @@
 - [Testing](https://github.com/melonproject/protocol#testing)
 
 ## Economics
-- [[Pricing of Module class rewards]]
-- [[Pricing of Melon trading fees]]
+- [[Melon rewards creation amount]]
+- [[Melon rewards distributions]]
+- [[Melon trading fees]]
+
 
 ## Core
 - [[Performance calculations]]
