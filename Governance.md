@@ -17,7 +17,7 @@ Looking at the above decision making points we can categorize them into three `m
 
 ### Technical Governance
 
-Technical governance will likely follow a similiar approach as the bicameral aspect of to the [Yellow Paper Council](https://github.com/gavofyork/curly-engine).
+Technical governance will likely follow a similiar approach as the bicameral aspect of the [Yellow Paper Council](https://github.com/gavofyork/curly-engine).
 
 ### Economic Governance
 
