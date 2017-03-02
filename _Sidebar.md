@@ -3,7 +3,7 @@
 - [Testing](https://github.com/melonproject/protocol#testing)
 
 ## Economics
-- [[Melon reward creation & distribution]]
+- [[Melon reward distribution]]
 - [[Melon usage fees]]
 
 
