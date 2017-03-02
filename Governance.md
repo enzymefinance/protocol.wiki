@@ -27,4 +27,4 @@ For the economic governance it is likely that it will be a system of _continuous
 
 The political governance aspect will likely be the only kind of governance that requires active participation of the Melon token holders. 
 
-It's likely that votes of this kind of governance would be held once or twice a year in an _annual general meeting_ of Melon token holders. Platforms like [Boardroom](http://boardroom.to/) could help facilitate this in a decentralized way.
+It's likely that votes of this kind of governance would be held once or twice a year in an _annual or semi-annual general meeting_ of Melon token holders. Platforms like [Boardroom](http://boardroom.to/) could help facilitate this meeting in a decentralized way.
