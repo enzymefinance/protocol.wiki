@@ -3,7 +3,7 @@
 Decentralised governance is a key part of the Melon protocol. Especially important to come to consensus about 
 
 - Melon protocol upgrades
-- Melon reward creation and Melon reward distribution, Melon usage fees
+- Melon reward creation & distribution, Melon usage fees
 - Allocation of _Maintenance & Multichain_ funds
 
 Looking at the above decision making points we can categorize them into three `meta` topics or three different kinds of Governance
@@ -11,7 +11,7 @@ Looking at the above decision making points we can categorize them into three `m
 - Technical Governance
    - Melon protocol upgrades
 - Economic Governance
-   - Melon reward creation and Melon reward distribution, Melon usage fees
+   - Melon reward creation & distribution, Melon usage fees
 - Political Governance
    - Allocation of Maintenance & Multichain fund
 
