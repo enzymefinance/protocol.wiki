@@ -12,7 +12,7 @@ A blockchain protocol for digital asset management. It enables participants to s
 - Minimize trust
   - Prevent/limit front running
      - See [[Data Feeds]]
-     - See [[Exchange]]
+     - See [[Exchanges]]
   - Prevent/limit insider trading
      - See [[Data Feeds]]
      - See [[Risk Management]]
