@@ -55,4 +55,12 @@ The legal entity must be either:
   - Net sales or net revenues of at least €40 million, - Shareholders’ equity of at least €2 million;
  
 
+Any individual or entity **not** meeting the above criteria would automatically default to being qualified as a **retail investor**.
+
+**The Eligibility Engine**
+
+Now that we have a rough idea which information should be collected from a KYC/AML, we can easily run this through the "eligibility engine" module to determine whether the investor is suitable or not for the fund structure they want to invest in.
+
+Example: If fund A wants to make itself available only to **professional investors** in order to adhere by its own legal requirements, they can overlay an eligibility engine which scans for the necessary requirements and only lets investment passes through once it has found all the necessary KYC/AML data to approve **professional** status.
+
 
