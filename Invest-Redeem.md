@@ -13,3 +13,5 @@ When investing its important to also have legal in mind. Key challenges are:
 
 1. AML/KYC Protocol
 2. Eligibility
+
+(See compliance section)
