@@ -7,7 +7,7 @@ The below is intended simply as an example mirroring some common best industry p
 
 Best practices in compliance might take the form of;
 - Identity management of Fund Manager or Corporate Entity KYC/AML
-- Identity management of Individual Investors or Entities Investing KYC/AML
+- Identity management of Individual Investors KYC/AML
 - Processing Investors eligibility through an Eligibility Engine
 
 
@@ -32,6 +32,27 @@ A Corporate Entity's KYC/AML might include;
 - Directors names (KYC/AML preferable on them too)
 - KYC/AML on any company owners with > 20% equity in the entity
 
-Now lets consider; Identity management of individual Investors or Entities KYC/AML
+Now lets consider; Identity management of Investors KYC/AML
+Typically, it is important to determine whether an investor is qualified as a **retail investor** or a **professional investor**
 
-Investors
+The qualification of each client will typically determine the regime of protection given to the investor (typically retail investors get maximum protection and professional investors get less protection)
+
+An investor (individual or legal entity) would typically be qualified as a **professional** if they meet the following criteria;
+
+**Individuals**
+At least two of the following criteria should be fulfilled:
+- Individual must hold a portfolio of financial instruments worth more than €500,000;
+- Individual must have carried out an average of at least ten trades per quarter in financial instruments, all of
+which significant in size, over the previous four quarters;
+- Individual must have held a professional position in the financial sector for at least one year that required knowledge of investments in financial instruments.
+
+**Legal Entities**
+The legal entity must be either: 
+- Be an authorised legal entity
+- State/public public
+- Large undertakings, fulfilling at least two of the following criteria:
+  - A total balance sheet of at least €20 million,
+  - Net sales or net revenues of at least €40 million, - Shareholders’ equity of at least €2 million;
+ 
+
+
