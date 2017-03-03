@@ -38,9 +38,6 @@ Exchanges | High | Low
 Universe | Low | Low
 Management Fee | Low | Low
 Performance Fee | Low | Low
-KYC | High | High
-AML | High | High
-Eligibility Engine | High | High
 Invest | Low | Low
 Redeem | Low | Low
 Risk Management | High | High
