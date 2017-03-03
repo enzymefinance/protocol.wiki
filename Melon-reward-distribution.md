@@ -38,11 +38,15 @@ Exchanges | High | Low
 Universe | Low | Low
 Management Fee | Low | Low
 Performance Fee | Low | Low
+KYC | High | High
+AML | High | High
+Eligibility Engine | High | High
 Invest | Low | Low
 Redeem | Low | Low
 Risk Management | High | High
 Compliance | High | High
 Governance | High | High
+
 
 ### Decentralized Governance
 
@@ -50,4 +54,3 @@ The setting of the percentage amount will eventually be set by the Melon token H
 The setting of the initial inflation amount will eventually be set by the Melon token Holders via decentralized governance.
 
 How to maximize voter participation and how to organize voting in an orderly fashion is subject to further resarch.
-
