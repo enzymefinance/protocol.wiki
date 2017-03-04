@@ -14,7 +14,7 @@
 ## Assets
 - [[Asset/Wrappers]]
 
-## Modules Classes
+## Module Classes
 - [[Data Feeds]]
 - [[Exchanges]]
 - [[Universe]]
