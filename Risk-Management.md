@@ -16,7 +16,7 @@ The idea behind these is to give a set of rules to encourage sensible behaviour 
 - Volatility
    - Define volatility level and performance target and benchmark performance against
 
-**Higher Risk Fund Profiles**
+**Higher Risk Fund Profile**
 - No limit to diversity
    - If fund manager wants to invest 100% of AUM in one token, he/she has complete freedom to do so and investors                      have to trust his/her judgement understanding the potential consequences
 - No limit to liquidity
