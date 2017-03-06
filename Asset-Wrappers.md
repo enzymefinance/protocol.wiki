@@ -1,6 +1,6 @@
 ## Overview
 
-Asset/Wrappers describes how Assets should be built to be compliant with the Melon Protocol but also the Melon Portal (Interface).
+Asset/Wrappers describes how Assets should be built to be compliant with the Melon Protocol but also with the Melon Portal (Interface).
 
 **Important** Asset/Wrappers are not a Melon module class that pays rewards in Melon token to its developers, as in general they are not specifically developed for Melon. Even if there needs to be a wrapper built, it can be assumed that there is at least one group or party incentivized to do so. For example the Asset Creator.
 
@@ -11,14 +11,18 @@ Asset/Wrappers describes how Assets should be built to be compliant with the Mel
 - `decimals`
 - all functions and fields from [ERC20 Token contract](https://github.com/ethereum/EIPs/issues/20) standard
 
-If asset requires active action of the user for example in the form of voting then this has to be coded into a asset `wrapper`. That is an extension of the original asset contract that allows outside parties - in particular the Portfolio Manger - to retain _actions_ or _rights_ and avoid penalisation from non-action.
+If asset requires active action of the user for example in the form of voting then this has to be coded into a asset `wrapper`. That is an extension of the original asset contract that allows outside parties - in particular the Portfolio Manger - to retain _actions_ or _rights_ and avoid penalization from non-action.
 
-If above case the asset wrapper would be used instead of the original asset.
+In above case the asset _wrapper_ of the underlying asset would be used.
 
-## Asset Addresses
+## Assets/Wrappers Address List
 
 List of Addresses as deployed on the various Ethereum networks.
-Credit to [Maker](https://makerdao.com/) for [their work](https://github.com/OasisDEX/oasis-pro/blob/ce7011369bb25826e42cd907d37f988cf81f7b21/frontend/packages/dapple/package-post-init.js#L45-L108)
+
+### Acknowledgements
+[Maker](https://makerdao.com/) for their work on the [asset address list](https://github.com/OasisDEX/oasis-pro/blob/ce7011369bb25826e42cd907d37f988cf81f7b21/frontend/packages/dapple/package-post-init.js#L45-L108).
+
+### Asset Address List
 
 ```
 const tokens = {
