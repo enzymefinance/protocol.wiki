@@ -27,7 +27,7 @@ Disadvantages are
 
 ### Continuous delivery
 
-The second common pracitce for data feeds is continous delivery. Continuous delivery
+The second common practice for data feeds is continous delivery. Continuous delivery
 is the approach whereby the data feed smart contract operator continously delivers 
 data to the data feed smart contract. 
 
