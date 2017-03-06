@@ -59,7 +59,7 @@ Disadvantages are
 
 ### Malicious or Inactive Data Feed
 
-Should a data feed smart-contract operator become malicious or inactive, i.e. deliver wrong or infrequent data or stop delivering data at all to the data feed contract all investors of any given portfolio can still redeem the portion they own of all assets a protfolio holds _independently_ of an active data feed.
+Should a data feed smart-contract operator become malicious or inactive, i.e. deliver wrong or infrequent data or stop delivering data at all to the data feed contract all investors of any given portfolio can still redeem the portion they own of all assets a portfolio holds _independently_ of an active data feed.
 
 ## Technical Overview
 
