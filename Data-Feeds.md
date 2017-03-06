@@ -15,7 +15,7 @@ Delivery on request is the approach whereby a data feed smart-contract user make
 
 The data feed smart-contract _operator_ or then gets the data (e.g. from Kraken) and insert the data into the data feed smart-contract.
 
-The data feed smart-contract the delivers the data to the data feed user.
+The data feed smart-contract then delivers the data to the data feed user.
 
 Advantage of this approach are
 - Fast delivery of data
@@ -40,18 +40,22 @@ Advantage of this approach are
 
 Disadvantages are
 - Potential for delayed data
+- Visibility of the data as stored in the contract before request that acts upon this data has been made
 
 ### Hybrid approach
 
 The Melonport solution for a data feed module is mostly derived from the continous delivery approach.
 
-By using a self imposed frequency _f_ for how often the data feed smart-contract should be updated with new data and by using a _expiration time_ for the how long data is considered valid. One can set a upper limit for how long data can be delayed between the continous calls.
+By using a self imposed frequency _f_ for how often the data feed smart-contract should be updated with new data and by using a _expiration time_ for the how long data is considered valid. One can set an upper limit for how long data can be delayed between the continuous calls.
 
 Advantage of this approach are
 - No visibility of the data _request_ before the data has been delivered.
 - Certainty over delivered data
 - Scales well in terms of gas usage for many data feed smart-contract users
 - Mitigated potential for delayed data
+
+Disadvantages are
+- Visibility of the data as stored in the contract before request that acts upon this data has been made
 
 ### Malicious or Inactive Data Feed
 
