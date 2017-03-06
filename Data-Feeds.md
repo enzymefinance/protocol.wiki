@@ -13,7 +13,7 @@ There are two common approaches for data feeds, _delivery on request_ and _conti
 
 Delivery on request is the approach whereby a data feed smart-contract user makes a call to the data feed _smart-contract_ to request the delivery of data. 
 
-The data feed smart-contract _operator_ or then gets the data (e.g. from Kraken) and insert the data into the data feed smart-contract.
+The data feed smart-contract _operator_ then gets the data (e.g. from Kraken) and insert the data into the data feed smart-contract.
 
 The data feed smart-contract then delivers the data to the data feed user.
 
