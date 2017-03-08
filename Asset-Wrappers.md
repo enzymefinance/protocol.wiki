@@ -19,10 +19,18 @@ In above case the asset _wrapper_ of the underlying asset would be used.
 
 List of Addresses as deployed on the various Ethereum networks.
 
-### Acknowledgements
-[Maker](https://makerdao.com/) for their work on the [asset address list](https://github.com/OasisDEX/oasis-pro/blob/ce7011369bb25826e42cd907d37f988cf81f7b21/frontend/packages/dapple/package-post-init.js#L45-L108).
+### Currently used Asset Address List
 
-### Asset Address List
+```
+  EtherToken: 0xc5f550c78db2ee33e5867c432e175cac89073772
+  BitcoinToken: 0x23bb1f93c168a290f0626ec9b9fd8ba8c8591752
+  RepToken: 0x02a2656ad55e07c3bc7b5d388e80d5a675b28a20
+  EuroToken: 0x605832d1f474cafc26951287ec47d5c09334f1ce
+```
+### Intended Extension
+
+#### Acknowledgements
+[Maker](https://makerdao.com/) for their work on the [asset address list](https://github.com/OasisDEX/oasis-pro/blob/ce7011369bb25826e42cd907d37f988cf81f7b21/frontend/packages/dapple/package-post-init.js#L45-L108).
 
 ```
 const tokens = {
