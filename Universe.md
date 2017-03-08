@@ -1,6 +1,6 @@
 ## Overview 
 
-- Pre-defines a set of assets the Portfolio Manager can trade in. Portfolio manager only be able to trade those assets.
+- Pre-defines a set of assets the Portfolio Manager can trade in. Portfolio manager is only able to trade those assets.
 - Pre-defines a set of price feeds linked to those assets against which performance is calculated.
 - Links a [[Risk Management]] module to the Universe module which
     - Links Asset Pairs to Exchange(s). The Portfolio Manager can only trades these asset pairs at the linked against exchanges. In the quantity and time horizon specified in the Risk management module itself.
