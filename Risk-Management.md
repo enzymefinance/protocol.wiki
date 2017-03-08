@@ -30,5 +30,4 @@ The idea behind these is to give a set of rules to encourage sensible behaviour 
 
 ## Technical Overview
 
-Links Asset _Pairs_ to Exchange(s). 
-The Portfolio Manager can only trades these asset pairs at the _linked against_ exchanges.
+Links Asset Pairs to Exchange(s). The Portfolio Manager can only trades these asset pairs at the linked against exchanges. In the quantity and time horizon specified in the Risk management module itself.
