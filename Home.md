@@ -19,7 +19,7 @@ A blockchain protocol for digital asset management. It enables participants to s
   - Prevent/limit market manipulation
      - See [[Risk Management]]
   - Prevent/limit unequal treatment of portfolio clients
-     - See [[Invest/Redeem]]
+     - See [[Participation]]
   - Prevent/limit embezzlement of funds
      - See [[Universe]]
      - See [[Risk Management]]
