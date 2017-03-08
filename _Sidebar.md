@@ -6,7 +6,6 @@
 - [[Melon reward distribution]]
 - [[Melon usage fees]]
 
-
 ## Core
 - [[Performance calculations]]
 - [[Share Price calculations]]
@@ -16,11 +15,11 @@
 
 ## Module Classes
 - [[Data Feeds]]
-- [[Exchanges]]
 - [[Universe]]
-- [[Management/Performance Fees]]
-- [[Invest/Redeem]]
 - [[Risk Management]]
+- [[Exchanges]]
+- [[Management/Performance Fees]]
+- [[Participation]]
 - [[Compliance]]
 
 ## Maintenance
