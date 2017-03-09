@@ -66,5 +66,5 @@ Example: If fund A wants to make itself available only to **professional investo
 
 **Expiration date**
 
-Rules & Regulations change all the time, so one potential solution is for the **eligibility engine** to have the option to expire every six months or so in order to give the opportunity for an **upgrade**. 
+Rules & regulations change all the time, so one potential solution is for the **eligibility engine** to have the option to expire every six months or so in order to give the opportunity for an **upgrade**. 
 
