@@ -64,7 +64,7 @@ Now that we have a rough idea which information should be collected from a KYC/A
 Example: If fund A wants to make itself available only to **professional investors** in order to adhere by its own legal requirements, they can overlay an eligibility engine which scans for the necessary requirements and only lets investment passes through once it has found all the necessary KYC/AML data to approve **professional** status.
 
 
-**Expiration date**
+**Expiration and Update mechanism**
 
-Rules & regulations change all the time, so one potential solution is for the **eligibility engine** to have the option to expire every six months or so in order to give the opportunity for an **upgrade**. 
+Rules & regulations change all the time, so one potential solution is for the **eligibility engine** to have the option to expire every six months or so in order to give the opportunity for **updates** to be made to the eligibility engine. 
 
