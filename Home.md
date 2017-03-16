@@ -23,7 +23,7 @@ A blockchain protocol for digital asset management. It enables participants to s
   - Prevent/limit embezzlement of funds
      - See [[Universe]]
      - See [[Risk Management]]
-- Improve efficieny
+- Improve efficiency
    - Setup costs
    - Running costs
 
