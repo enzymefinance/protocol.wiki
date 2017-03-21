@@ -1,6 +1,6 @@
 ## Overview 
 
-- Pre-defines a set of [assets](Asset Wrappers) the Portfolio Manager can trade in. Portfolio manager is only able to trade those assets.
+- Pre-defines a set of [assets](Asset/Wrappers) the Portfolio Manager can trade in. Portfolio manager is only able to trade those assets.
 - Pre-defines a set of [price feeds](DataFeed) linked to those assets against which performance is calculated.
 - Pre-defines a set of [exchanges](Exchange) linked to those assets against which performance is calculated.
 
