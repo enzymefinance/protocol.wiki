@@ -19,10 +19,11 @@ In above case the asset _wrapper_ of the underlying asset would be used.
 
 List of Addresses as deployed on the various Ethereum networks.
 
-### Currently used Asset Address List
+### Currently used Asset Address List on Kovan
 
 ```
   EtherToken: 0xc5f550c78db2ee33e5867c432e175cac89073772
+  MelonToken: 0xfcf98c25129ba729e1822e56ffbd3e758b81ce7c
   BitcoinToken: 0x23bb1f93c168a290f0626ec9b9fd8ba8c8591752
   RepToken: 0x02a2656ad55e07c3bc7b5d388e80d5a675b28a20
   EuroToken: 0x605832d1f474cafc26951287ec47d5c09334f1ce
