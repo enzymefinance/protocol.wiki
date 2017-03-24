@@ -9,7 +9,7 @@ A blockchain protocol for digital asset management. It enables participants to s
      - See [[Share Price calculations]]
    - Track-record
      - See [[Performance calculations]]
-- Minimize trust
+- Minimize trust requirements
   - Prevent/limit front running
      - See [[Data Feeds]]
      - See [[Exchanges]]
