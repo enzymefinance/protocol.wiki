@@ -1,4 +1,4 @@
-#[Melon](Home)
+# [Melon](Home)
 - [Installation](https://github.com/melonproject/protocol#installation)
 - [Testing](https://github.com/melonproject/protocol#testing)
 
