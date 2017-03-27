@@ -76,11 +76,59 @@ The corresponding function signatures in Solidity are
 
 Price Feeds are a subset of Data Feeds.
 
-- Information
-  - `Price`
-  - `Timestamp`
+- A data field
+```
+    struct Data {
+        uint timestamp; // Timestamp of last price update of this asset
+        uint price; // Price of asset quoted against `quoteAsset` times ten to the power of {decimals of this asset}
+    }
+    mapping (address => Data) data; // Address of asset => price of asset
+``` 
+
+- A quote asset
+```
+    /// Note: By definition the price of the quote asset against itself (quote asset) is always equals one
+    address quoteAsset; // Is the quote asset of a portfolio against which all other assets are priced against
+```
+**Important:** The quote asset has to be the same as the `referenceAsset`in the [Core] contract. 
 
 The corresponding function signatures in Solidity are
+```
+    // Pre: Asset has been initialised
+    // Post: Returns boolean if data is valid
+    function getStatus(address ofAsset)
+        constant
+        data_initialised(ofAsset)
+        returns (bool)
+    {
+        return now - data[ofAsset].timestamp <= validity;
+    }
 
-- `function getPrice(address ofAsset) constant returns (uint) { return informations[ofAsset].price; }`
-- `function getTimestamp(address ofAsset) constant returns (uint) { return informations[ofAsset].timestamp; }`
+    // Pre: Asset has been initialised and is active
+    // Post: Price of asset, where last updated not longer than `validity` seconds ago
+    function getPrice(address ofAsset)
+        constant
+        data_initialised(ofAsset)
+        data_still_valid(ofAsset)
+        returns (uint)
+    {
+        return data[ofAsset].price;
+    }
+
+    // Pre: Asset has been initialised and is active
+    // Post: Timestamp and price of asset, where last updated not longer than `validity` seconds ago
+    function getData(address ofAsset)
+        constant
+        data_initialised(ofAsset)
+        data_still_valid(ofAsset)
+        returns (uint, uint)
+    {
+        return (data[ofAsset].timestamp, data[ofAsset].price);
+    }
+```
+
+and 
+
+```
+    function getQuoteAsset() constant returns (address) { return quoteAsset; }
+```
