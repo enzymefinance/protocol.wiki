@@ -1,6 +1,6 @@
 ## Overview
 
-We are dedicated to provide a solution to Melon protocol participants to setup a legally compliant portfolio.
+We are dedicated to providing a solution to Melon protocol participants who want setup legally compliant portfolios.
 
 The below is intended simply as an example mirroring some common best industry practice ideas and do not under any circumstances suggest that the below is relevant for users. Each user should research the rules and regulations of their respective jurisdictions and apply them appropriately.
 
@@ -18,7 +18,7 @@ A Fund Manager KYC/AML might include;
 - Utility bills (proof of residence)
 - Source of funds
 - Proof/ knowledge in financial instruments
-- Multig info for other authorised parties
+- Multsig info for other authorised parties
 
 A Corporate Entity's KYC/AML might include;
 - Regulatory status (if regulated, move to "light" KYC/AML version)
@@ -27,7 +27,7 @@ A Corporate Entity's KYC/AML might include;
 - Utility bills (proof of residence)
 - Source of funds
 - Proof/ knowledge in financial instruments
-- Multig info for authorised parties
+- Multsig info for authorised parties
 - Company information (eg. articles of association)
 - Directors names (KYC/AML preferable on them too)
 - KYC/AML on any company owners with > 20% equity in the entity
