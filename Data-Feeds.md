@@ -90,7 +90,7 @@ Price Feeds are a subset of Data Feeds.
     /// Note: By definition the price of the quote asset against itself (quote asset) is always equals one
     address quoteAsset; // Is the quote asset of a portfolio against which all other assets are priced against
 ```
-**Important:** The quote asset has to be the same as the `referenceAsset`in the [Core] contract. 
+**Important:** The quote asset has to be the same as the `referenceAsset`in the _core contract_. 
 
 The corresponding function signatures in Solidity are
 ```
