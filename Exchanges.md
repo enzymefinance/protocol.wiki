@@ -6,7 +6,7 @@ Currently used exchange implementation is a derivative of [Maker](https://github
 
 ### Deployment Addresses
 
-- Kovan: [0x7c7B4904e37C71845FDC1c75D20FF6ee3c80eCB4](https://kovan.etherscan.io/address/0x7c7B4904e37C71845FDC1c75D20FF6ee3c80eCB4)
+- Exchange [0x7c7B4904e37C71845FDC1c75D20FF6ee3c80eCB4](https://kovan.etherscan.io/address/0x7c7B4904e37C71845FDC1c75D20FF6ee3c80eCB4)
 
 ### Intended Extension
 
