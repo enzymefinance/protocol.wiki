@@ -21,13 +21,12 @@ List of Addresses as deployed on the various Ethereum networks.
 
 ### Currently used Asset Address List on Kovan
 
-```
-  EtherToken: 0xc5f550c78db2ee33e5867c432e175cac89073772
-  MelonToken: 0xfcf98c25129ba729e1822e56ffbd3e758b81ce7c
-  BitcoinToken: 0x23bb1f93c168a290f0626ec9b9fd8ba8c8591752
-  RepToken: 0x02a2656ad55e07c3bc7b5d388e80d5a675b28a20
-  EuroToken: 0x605832d1f474cafc26951287ec47d5c09334f1ce
-```
+- EtherToken [0x7506c7BfED179254265d443856eF9bda19221cD7](https://kovan.etherscan.io/address/0x7506c7bfed179254265d443856ef9bda19221cd7)
+- MelonToken [0x4dffea52b0b4b48c71385ae25de41ce6ad0dd5a7](https://kovan.etherscan.io/address/0x4dffea52b0b4b48c71385ae25de41ce6ad0dd5a7)
+- BitcoinToken [0x9E4C56a633DD64a2662bdfA69dE4FDE33Ce01bdd](https://kovan.etherscan.io/address/0x9e4c56a633dd64a2662bdfa69de4fde33ce01bdd)
+- RepToken [0xC151b622fDeD233111155Ec273BFAf2882f13703](https://kovan.etherscan.io/address/0xc151b622fded233111155ec273bfaf2882f13703)
+- EuroToken [0xF61b8003637E5D5dbB9ca8d799AB54E5082CbdBc](https://kovan.etherscan.io/address/0xf61b8003637e5d5dbb9ca8d799ab54e5082cbdbc)
+
 ### Intended Extension
 
 #### Acknowledgements
