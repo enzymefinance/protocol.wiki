@@ -5,7 +5,7 @@
 Currently used exchange implementation is a derivative of [Maker](https://github.com/makerdao/maker-otc/blob/master/contracts/simple_market.sol) exchange.
 
 ```
- Exchange: 0x50396a51a81b938ccb2d1466de9eebc49d5564f5
+ Exchange: [0x7c7B4904e37C71845FDC1c75D20FF6ee3c80eCB4](https://kovan.etherscan.io/address/0x7c7B4904e37C71845FDC1c75D20FF6ee3c80eCB4)
 ```
 
 ### Intended Extension
