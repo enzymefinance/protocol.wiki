@@ -22,8 +22,6 @@
 - [[Participation]]
 - [[Compliance]]
 
-## Auxiliary Infrastructure
+## Substructure
 - [[Satellite]]
-
-## Future
 - [[Governance]]
