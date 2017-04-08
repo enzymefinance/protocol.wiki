@@ -23,5 +23,7 @@
 - [[Compliance]]
 
 ## Substructure
-- [[Satellite]]
+- [[Satellites]]
+
+## Future
 - [[Governance]]
