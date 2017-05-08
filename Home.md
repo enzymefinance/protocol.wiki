@@ -4,11 +4,6 @@ A blockchain protocol for digital asset management. The open source Melon protoc
 
 ## Mission statement
 
-- Maximize transparency
-   - Accounting
-     - See [[Share Price calculations]]
-   - Track-record
-     - See [[Performance calculations]]
 - Minimize trust requirements
   - Prevent/limit front running
      - See [[Data Feeds]]
@@ -23,6 +18,11 @@ A blockchain protocol for digital asset management. The open source Melon protoc
   - Prevent/limit embezzlement of funds
      - See [[Universe]]
      - See [[Risk Management]]
+- Maximize transparency
+   - Accounting
+     - See [[Share Price calculations]]
+   - Track-record
+     - See [[Performance calculations]]
 - Improve efficiency
    - Setup costs
    - Running costs
