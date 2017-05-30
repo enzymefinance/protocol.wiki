@@ -18,7 +18,7 @@
 - [[Universe]]
 - [[Risk Management]]
 - [[Exchanges]]
-- [[Fees]]
+- [[Rewards]]
 - [[Participation]]
 - [[Compliance]]
 
