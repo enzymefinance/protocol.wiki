@@ -6,10 +6,6 @@
 - [[Melon reward distribution]]
 - [[Melon usage fees]]
 
-## Core
-- [[Performance calculations]]
-- [[Share Price calculations]]
-
 ## Assets
 - [[Asset/Wrappers]]
 
